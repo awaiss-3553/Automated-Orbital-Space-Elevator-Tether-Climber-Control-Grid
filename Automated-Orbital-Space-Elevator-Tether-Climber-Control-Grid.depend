@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1796490946 source:c:\users\user\downloads\automated-orbital-space-elevator-tether-climber-control-grid\main.cpp
+	<iostream>
+	<string>
+	<iomanip>
+	<exception>
+
